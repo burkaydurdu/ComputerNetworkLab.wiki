@@ -1,5 +1,3 @@
-# SIP (S​ession I​nitiation P​rotocol)
-
 Oturum Başlatma Protokolü. **IP (Internet Protocol)** üzerinde çalışan multimedya (ses, görüntü) oturumlarını oluşturmak, değiştirmek ve sonlandırmak için tasarlanmıştır.
 Bir multimedya uygulaması olan internet üzerinde
 ses iletimi ile telefon aramaları yapan **VOIP** dünyasında SIP’in çok hızlı bir şekilde kullanımı artmıştır. HTTP, SMTP gibi TCP/IP’nin uygulama katmanında çalışan bu protokol, metin tabanlıdır, açık ve esnektir.
