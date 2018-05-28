@@ -1,10 +1,9 @@
 Veri iletimi kablolu ve kablosuz olmak üzere iki kategoriye ayrılabilir.
 
-![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/AG_1.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/AG_1.png)
 
 ### Veri İletim Ortamları
-
-![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/AG_2.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/AG_2.png)
 
 #### ``Bükülü-Çift(Twisted-Pair) Kablo``
 
@@ -35,9 +34,9 @@ Bükülü çiftler 2 gruba ayrılır.
 İnce, esnek ortamda optik ışığı iletme yeteneğine sahiptir. Ultra erimiş silis, cam fiber
 veya plastikten oluşturulur. Silindirik şekli vardır. Ortak merkezli 3 tabakası vardır. Çekirdek, kaplama ve kılıfı vardır. Çekirdeğin çok ince teller halinde plastik veya camdan yapılmış fiberi vardır. Kaplama kısmı; çekirdekten farklı özelliklere sahip olup, cam veya plastikten oluşur. 3. Katman olan kılıf kısmı ise bir veya birden fazla kaplanmış fiberi çevreleyen yapıdır.
 
-![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/AG_3.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/AG_3.png)
 
 **Çok Modlu:** Farklı açılarda gelenleri de iletir. Birden fazla iletim yolu var.
 **Tek Modlu:** Çekirdeğin yarı çapı azaldıkça, daha az açı yansır.
 
-![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/AG_4.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/AG_4.png)
