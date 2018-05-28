@@ -25,7 +25,7 @@ Bu teknoloji fazladan hız, kontrol, güvenlik, gizlilik ve asgari erişim gibi 
 
 SIP ağını kullanmak isteyen istemciler kendilerini bu ağa kayıt ettirirler. Bunu sağlayan sunuculara kayıt sunucuları denir.
 
-<p style="text-align:center">![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_4.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_4.png)
 
 ## Redirect Server (Yönlendirme Sunucusu)
 
@@ -69,12 +69,12 @@ SIP protokolünde oturum kurulduktan sonra yapılacak iletişimde (ses, video, m
 
 ## DENEY
 
-<p style="text-align:center">![image](ComputerNetworkLab/SIP_2.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_2.png)
 
 > Öncelikle Setting kısmından kendi domain namemi oluşturuyorz. Servisi yeniden başlattığımız zaman ``Görev Yöneticisinden`` domain name güncellenecektir.
 
-<p style="text-align:center">![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_1.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_1.png)
 
 > .csv File sekmesinden user olusturuyoruz. Daha sonra bir kullanıcı daha oluşturuyoruz. Bu kullanıcıda biz oluyoruz. *OfficeSIP Message* programından kendimiz giriş yapıyoruz. *OfficeSIP Message programından* > *Contacts* > *Add Contact* seçeneğine tıklayarak mesajlaşacağımız kullanıcıyı ekliyoruz. (Tabi bu kullanıcılar server tarafından eklenmiş olmalı.)
 
-<p style="text-align:center">![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_3.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_3.png)
