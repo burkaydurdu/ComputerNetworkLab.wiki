@@ -1,5 +1,3 @@
-# AĞ İLETİŞİM ORTAMLARI
-
 Veri iletimi kablolu ve kablosuz olmak üzere iki kategoriye ayrılabilir.
 
 ![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/AG_1.png)
