@@ -69,7 +69,7 @@ SIP protokolünde oturum kurulduktan sonra yapılacak iletişimde (ses, video, m
 
 ## DENEY
 
-<p style="text-align:center">![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/SIP_2.png)
+<p style="text-align:center">![image](ComputerNetworkLab/SIP_2.png)
 
 > Öncelikle Setting kısmından kendi domain namemi oluşturuyorz. Servisi yeniden başlattığımız zaman ``Görev Yöneticisinden`` domain name güncellenecektir.
 
