@@ -16,19 +16,19 @@ Herhangi bir verinin MPLS üzerinden taşınmasını sağlayan özeliğe (Any Tr
 
 Internet üzerindeki yönlendirme verilerini her yönlendirici için dağıtan protokoldür. Eğer bir servis sağlayıcı MPLS yönlendirmeyi kendi ağında kullanırsa (ISP Core network), BGP gibi oldukça büyük bir hafıza gereksinimi olan protokolü ağındaki her yönlendiricide kullanmak zorunda kalmayacaktır
 
-![image](image/MPLS_1.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/MPLS_1.png)
 
 > Görüldüğü üzere BGP server sadece köşe routerlara bilgi servisi vermektedir.
 
 ### MPLS ile VPN oluşturma
 
-![image](image/MPLS_2.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/MPLS_2.png)
 
 > Yukarıda görülen yapıya göre anlatıcak olursak. VPN bağlantısı yapıcak her client'ın **customer edge router** mevcuttur. Internet sağlayıcı firmanın tanımladığı *MPLS* ağının **provider edge router**  client ların *customer edge router* larını kayıt ederler. Şirketin VPN ağına başka bir ofisini kayıt ettirmek isterse sadece *provider* router bu *customer router tanıtmak olucaktır.* Bu şekilde güvenli bir ağ modeli oluşturulur.
 
 ### MPLS Etiketleri
 
-![image](image/MPLS_3.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/MPLS_3.png)
 
 MPLS etiketleri Şekil 4’te verilen veri yapısını içerir. İlk 20-bit tekil etiket değeridir. Bu alan **1048575** adet etiketin tanımlanmasına imkan tanır ancak ilk 16 etiket (0-15 ) özel anlam içerdikleri için kullanılmazlar. **EXP** alanı servis kalitesi için kullanılır. Bu 3 bit başlangıçta deneysel olarak kullanıldıkları için hala EXP *(experimental-deneysel)* olarak isimlendirilmektedir. **BoS(Bottom of Stack)** biti eğer 1 ise etiket alanının bittiğini belirtir. Bir paket doğal olarak birden fazla MPLS ağdan geçebileceği için birden fazla etikete sahip olabilir. **BoS** *0* olduğu durumda şu andaki etiketi yeni bir etiket takip etmektedir. 24 ve 21 arasındaki 8 bit ise yaşama süresi **( Time To Live-TTL)** değerini taşır ve paketin
 
@@ -36,12 +36,12 @@ MPLS etiketleri Şekil 4’te verilen veri yapısını içerir. İlk 20-bit teki
 
 MPLS yönlendiriciler birden fazla etiketi aynı pakete koymak durumundan kalabilirler. Bu etiketleri bir yığın halinde veri paketine eklenerek yapılır. Veri paketinin ilk kısmındaki etikete tepe etiket denir ve son etiketin BoS biti bir olarak işaretlenir. Aşağıdaki şekil örnek bir MPLS yığınını göstermektedir.
 
-![image](image/MPLS_4.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/MPLS_4.png)
 
 
 Etiket yığını katman 3 paketinin önünde bulunur. Bu durumda MPLS etiketleri **katman 2** başlığından sonra ve **katman 3** başlığından önce olacak şekilde konumlandırılır.
 
-![image](image/MPLS_5.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/MPLS_5.png)
 
 ### Etiket Anahtarlamalı Yönlendirici(​Label Switch Router)
 
@@ -59,7 +59,7 @@ Etiket Anahtarlamalı Yönlendirici (Label Switch Router - LSR) MPLS desteği ol
 
 LSP MPLS ağı içerisinde LSRlar tarafından anahtarlanan bir paketin çizdiği rotaya verilen isimdir. LSPye ait ilk LSR ingress LSRdır ve LSPye ait son LSR ise egress LSRdır. LSP üzerindeki ilk ve son LSRlar dışındaki LSRlar ise ara LSRlardır.
 
-![image](image/MPLS_6.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/MPLS_6.png)
 
 ### Aktarma Eşitlik Sınıfı(​Forwarding Equivalence Class-FEC)
 
