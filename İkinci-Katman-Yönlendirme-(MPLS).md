@@ -76,9 +76,10 @@ Aşağıda bu durum bir örnekle açıklanmıştır.
 Ingress LSRda pakete konulan ilk etiket bir LSPye aittir. Dolayısıyla paket MPLS ağının içerisinden geçerken bu ön tanımlı yolu kullanır. Yol boyunca değişen tek şey paketin içerisindeki etiketin LSRlar tarafından değiştirilmesidir. Ara LSRlar gelen paketin tepe (top) etiketini değiştirip iletirler. Paketin egress LSRı ise etiketi paketten çıkarır ve paketi yönlendirir. MPLS üzerinden IPv4 paketlerinin transfer edilmesi örneğini ele alalım. Bu durumda MPLS ağındaki LSRlar IPv4 tabanlı bir Internal Gateway Protocol (IGP) koşarlar. MPLS ağındaki en uygun rotayı bulmak için Open Shortest Path First (**OSPF**), Enhanced Interior Gateway Routing Protcol (EIGRP), v.b. Protokoller kullanılır. Ingres LSR IPv4 paketinin hedef adresine bakar ve bir etiketle etiketledikten sonra paketi iletir. Ara LSRlar etiketlenmiş paketi alır ve etiketini yenisiyle değiştirip bir sonraki LSRa yönlendirir. Egress LSR etiketi paketten çıkarır ve bu şekilde sonraki tanımlı yönlendiriciye paketi iletir. Bu sistemin çalışması için komşu LSRların her IGP öneki (IP prefix) için hangi etiketi kullanacaklarına karar vermeleri gerekir. Dolayısıyla her LSR gelen etiketi hangi etiketle değiştirmesi gerektiğine karar vermelidir. Bunu sağlamak için kullanılacak etiketlerin ağdaki yönlendiricilere bir şekilde öğretilmesi gerekir. Ve bütün etiketler komşu düğümlere özeldirler ve yereldirler. Dolayısıyla etiketlerin IP adreslerinde olduğu gibi global anlamı yoktur. Komşu LSRların hangi önek (prefix) için hangi etiketleri kullanacaklarına karar vermeleri için bir şekilde iletişime geçmiş olmaları beklenir. Bundan dolayı etiket dağıtım protokolü (LDP) gerekir.
 
 Etiketleri bir MPLS ağda iki şekilde dağıtabilirsiniz:
-● Zaten var olan IP yönlendirme protokolü paketlerine ekleyerek
-● Yada etiketleri dağıtan ayrı bir protokol tanımlayarak.
+- Zaten var olan IP yönlendirme protokolü paketlerine ekleyerek
+- Yada etiketleri dağıtan ayrı bir protokol tanımlayarak.
 
 İkinci yöntem ise ek bir etiket dağıtım protokolünün gerçeklenmesidir. Bu yöntem yönlendirme protokolünden bağımsız olma avantajına sahiptir. Bu durumda IP yönlendirme protokolünün etiket taşıyıp taşımayacağına bakılmaksızın etiketler etkin olarak dağıtılabilir. Bu yaklaşımı dezavantajı ise yeni bir protokol geliştirme ihtiyacıdır. Bütün yönlendirme donanımı üreticilerin ortak yaklaşımı ise IGP prefixlerine ait etiketleri dağıtan yeni bir etiket dağıtımı protokolü geliştirmek olmuştur. En çok bilinen ve kullanılan etiket dağıtım protokolü LDP’dir. Ancak LDP tek MPLS etiket dağıtım protokolü değildir. Aşağıda diğer iki kullanılan protokol ismi verilmiştir.
-● Tag Distribution Protocol (TDP)
-● Resource Reservation Protocol (RSVP)
+
+- Tag Distribution Protocol (TDP)
+- Resource Reservation Protocol (RSVP)
