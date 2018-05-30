@@ -32,7 +32,7 @@ Internet üzerindeki yönlendirme verilerini her yönlendirici için dağıtan p
 
 MPLS etiketleri Şekil 4’te verilen veri yapısını içerir. İlk 20-bit tekil etiket değeridir. Bu alan **1048575** adet etiketin tanımlanmasına imkan tanır ancak ilk 16 etiket (0-15 ) özel anlam içerdikleri için kullanılmazlar. **EXP** alanı servis kalitesi için kullanılır. Bu 3 bit başlangıçta deneysel olarak kullanıldıkları için hala EXP *(experimental-deneysel)* olarak isimlendirilmektedir. **BoS(Bottom of Stack)** biti eğer 1 ise etiket alanının bittiğini belirtir. Bir paket doğal olarak birden fazla MPLS ağdan geçebileceği için birden fazla etikete sahip olabilir. **BoS** *0* olduğu durumda şu andaki etiketi yeni bir etiket takip etmektedir. 24 ve 21 arasındaki 8 bit ise yaşama süresi **( Time To Live-TTL)** değerini taşır ve paketin
 
-### MPLS Etiket Yığını
+### MPLS Etiket Yığını
 
 MPLS yönlendiriciler birden fazla etiketi aynı pakete koymak durumundan kalabilirler. Bu etiketleri bir yığın halinde veri paketine eklenerek yapılır. Veri paketinin ilk kısmındaki etikete tepe etiket denir ve son etiketin BoS biti bir olarak işaretlenir. Aşağıdaki şekil örnek bir MPLS yığınını göstermektedir.
 
