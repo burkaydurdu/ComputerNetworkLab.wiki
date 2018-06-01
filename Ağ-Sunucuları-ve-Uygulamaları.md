@@ -65,10 +65,10 @@ Alan adı sistemi, host isimleri ile IP adresleri arasında çift taraflı dön�
 ### DNS Çözümlemesi
 
 
-![image](image/AG_SUN_1.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/AG_SUN_1.png)
 
 Görüldüğü üzere domainler farklılaşabilirler. Sağdan başlayıp sola doğru özelleşir ve kapsadığı IP alanları azalmaya başlar bu şekilde alt alanlara doğru **127** basamak dallanır. Her bir alan **63** karakterden oluşur.
 
-![image](image/AG_SUN_2.png)
+![image](https://github.com/burkaydurdu/ComputerNetworkLab/blob/master/image/AG_SUN_2.png)
 
 Her bir ağın tanımlı olduğu bir *DNS* sunucusu vardır. Ördeğin **KTU** ağındayız. Bu ağda ``ktu.edu.tr`` gibi uzantılı sayfaları istersek DNS  sunucusu bunları kendi veritabanından çıkartıp isteği çözümleyecektir. Fakat bu ağdan yurt dışında tanımlı bir ağın dosyası istendiğinde DNS sunucusu kendi veritabanından bunu bulamıcak ve bir üst olarak *root* **(kök)** sunucularına sorguyu yöneltir. Kök sunucuları sorguyu ilgili TLD(Top Level Domain) sunucularına yönlendirir. Bu şekilde o ağı tanımlayan DNS serverdan domain name çözümlenerek *IP* adresi alınır ve erişim sağlanır.
